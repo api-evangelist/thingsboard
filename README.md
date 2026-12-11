@@ -141,7 +141,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Thingsboard Agentic Access](https://apis.io/agentic-access/thingsboard/thingsboard-agentic-access/)
+- [ThingsBoard Agentic Access](https://apis.io/agentic-access/thingsboard/thingsboard-agentic-access/)
 
 #### JSON Schema (11)
 
@@ -175,8 +175,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Thingsboard Login Example](https://apis.io/examples/thingsboard/thingsboard-login-example/)
-- [Thingsboard Telemetry Post Example](https://apis.io/examples/thingsboard/thingsboard-telemetry-post-example/)
+- [ThingsBoard Login Example](https://apis.io/examples/thingsboard/thingsboard-login-example/)
+- [ThingsBoard Telemetry Post Example](https://apis.io/examples/thingsboard/thingsboard-telemetry-post-example/)
 
 #### Collections (131)
 
@@ -209,6 +209,27 @@ Postman and Open Collection request collections.
 - [ThingsBoard Edge API](https://apis.io/collections/thingsboard/open-thingsboard-edge/)
 - …and 106 more published on APIs.io
 
+#### Overlays (16)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ThingsBoard Admin Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-admin-controller-api-certification-overlay/)
+- [ThingsBoard Asset Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-asset-controller-api-certification-overlay/)
+- [ThingsBoard Asset Profile Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-asset-profile-controller-api-certification-overlay/)
+- [ThingsBoard Auth Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-auth-controller-api-certification-overlay/)
+- [ThingsBoard Dashboard Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-dashboard-controller-api-certification-overlay/)
+- [ThingsBoard Device Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-controller-api-certification-overlay/)
+- [ThingsBoard Device Profile Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-profile-controller-api-certification-overlay/)
+- [ThingsBoard Edge Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-edge-controller-api-certification-overlay/)
+- [ThingsBoard Entities Version Control Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-entities-version-control-controller-api-certification-overlay/)
+- [ThingsBoard Entity Query Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-entity-query-controller-api-certification-overlay/)
+- [ThingsBoard Entity View Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-entity-view-controller-api-certification-overlay/)
+- [ThingsBoard Mail Config Template Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-mail-config-template-controller-api-certification-overlay/)
+- [ThingsBoard Notification Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-notification-controller-api-certification-overlay/)
+- [ThingsBoard Notification Template Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-notification-template-controller-api-certification-overlay/)
+- [ThingsBoard O Auth 2 Config Template Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-o-auth-2-config-template-controller-api-certification-overlay/)
+- [ThingsBoard O Auth 2 Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-o-auth-2-controller-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -216,31 +237,32 @@ Spectral rulesets for the provider's contracts.
 - [ThingsBoard — jsonschema rules](https://apis.io/rules/thingsboard/thingsboard-jsonschema-spectral-rules/)
 - [ThingsBoard API Rules](https://apis.io/rules/thingsboard/thingsboard-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Thingsboard Authentication](https://apis.io/security/thingsboard/thingsboard-authentication/)
-- [Thingsboard Domain Security](https://apis.io/security/thingsboard/thingsboard-domain-security/)
+- [ThingsBoard Authentication](https://apis.io/security/thingsboard/thingsboard-authentication/)
+- [ThingsBoard Domain Security](https://apis.io/security/thingsboard/thingsboard-domain-security/)
+- [ThingsBoard Vulnerability Disclosure](https://apis.io/security/thingsboard/thingsboard-vulnerability-disclosure/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Thingsboard Plans Pricing](https://apis.io/plans/thingsboard/thingsboard-plans-pricing/)
-- [Thingsboard Price Estimates](https://apis.io/plans/thingsboard/thingsboard-price-estimates/)
+- [ThingsBoard Plans Pricing](https://apis.io/plans/thingsboard/thingsboard-plans-pricing/)
+- [ThingsBoard Price Estimates](https://apis.io/plans/thingsboard/thingsboard-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Thingsboard Rate Limits](https://apis.io/rate-limits/thingsboard/thingsboard-rate-limits/)
+- [ThingsBoard Rate Limits](https://apis.io/rate-limits/thingsboard/thingsboard-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Thingsboard Finops](https://apis.io/finops/thingsboard/thingsboard-finops/)
+- [ThingsBoard Finops](https://apis.io/finops/thingsboard/thingsboard-finops/)
 
 ## Where to find this API
 
@@ -249,26 +271,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.thingsboard.io/)
 - [Documentation](https://thingsboard.io/docs/)
 - [Getting started](https://thingsboard.io/docs/getting-started-guides/helloworld/)
+- [API reference](https://thingsboard.io/docs/pe/reference/)
 - [Pricing](https://thingsboard.io/pricing/)
 - [Support](https://thingsboard.io/docs/contact-us/)
 - [Changelog](https://thingsboard.io/docs/releases/releases-table/)
 - [Blog](https://thingsboard.io/blog/)
+- [Security](https://thingsboard.io/trust-center/report-vulnerability/)
+- [Trust centre](https://thingsboard.io/trust-center/)
+- [Terms of service](https://thingsboard.io/legal/terms-of-use/)
+- [Privacy policy](https://thingsboard.io/legal/privacy-policy/)
 - [GitHub](https://github.com/thingsboard)
 
 ## API Evangelist rating
 
-**Kin Score 59.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 63.0 |
+| Discoverability | 69.6 |
+| Contract quality | 71.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 75.0 |
-| Access clarity | 55.3 |
+| Access clarity | 53.2 |
 
-**Agent readiness 30.9** — agent-ready
+**Agent readiness 32.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -286,15 +313,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thingsboard/](https://apis.io/providers/thingsboard/).
 
