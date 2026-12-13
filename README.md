@@ -72,7 +72,7 @@ ThingsBoard is an open-source IoT platform for device connectivity, data collect
 
 Everything profiled for ThingsBoard is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thingsboard/](https://apis.io/providers/thingsboard/)** — or go straight to one of the APIs or properties below.
 
-### APIs (58)
+### APIs (98)
 
 - [ThingsBoard Admin Controller API](https://apis.io/apis/thingsboard/thingsboard-admin-controller-api/) — Admin
 - [ThingsBoard AI Model Controller API](https://apis.io/apis/thingsboard/thingsboard-ai-model-controller-api/) — Ai Model
@@ -132,10 +132,56 @@ Everything profiled for ThingsBoard is published on APIs.io rather than in this 
 - [ThingsBoard User Controller API](https://apis.io/apis/thingsboard/thingsboard-user-controller-api/) — User
 - [ThingsBoard Widget Type Controller API](https://apis.io/apis/thingsboard/thingsboard-widget-type-controller-api/) — Widget Type
 - [ThingsBoard Widgets Bundle Controller API](https://apis.io/apis/thingsboard/thingsboard-widgets-bundle-controller-api/) — Widgets Bundle
+- [ThingsBoard Agent App Profile Controller API](https://apis.io/apis/thingsboard/thingsboard-agent-app-profile-controller-api/) — The agent-app-profile-controller API from ThingsBoard, for agent-app-profile-controller.
+- [ThingsBoard Agent App Template Controller API](https://apis.io/apis/thingsboard/thingsboard-agent-app-template-controller-api/) — The agent-app-template-controller API from ThingsBoard, for agent-app-template-controller.
+- [ThingsBoard Agent Application Controller API](https://apis.io/apis/thingsboard/thingsboard-agent-application-controller-api/) — The agent-application-controller API from ThingsBoard, for agent-application-controller.
+- [ThingsBoard Agent Bulk Action Controller API](https://apis.io/apis/thingsboard/thingsboard-agent-bulk-action-controller-api/) — The agent-bulk-action-controller API from ThingsBoard, for agent-bulk-action-controller.
+- [ThingsBoard Agent Controller API](https://apis.io/apis/thingsboard/thingsboard-agent-controller-api/) — The agent-controller API from ThingsBoard, for agent-controller.
+- [ThingsBoard Agent Profile Controller API](https://apis.io/apis/thingsboard/thingsboard-agent-profile-controller-api/) — The agent-profile-controller API from ThingsBoard, for agent-profile-controller.
+- [ThingsBoard AI Chat Controller API](https://apis.io/apis/thingsboard/thingsboard-ai-chat-controller-api/) — The ai-chat-controller API from ThingsBoard, for ai-chat-controller.
+- [ThingsBoard AI Device Dashboard Controller API](https://apis.io/apis/thingsboard/thingsboard-ai-device-dashboard-controller-api/) — The ai-device-dashboard-controller API from ThingsBoard, for ai-device-dashboard-controller.
+- [ThingsBoard AI Resource Controller API](https://apis.io/apis/thingsboard/thingsboard-ai-resource-controller-api/) — The ai-resource-controller API from ThingsBoard, for ai-resource-controller.
+- [ThingsBoard AI Solution Controller API](https://apis.io/apis/thingsboard/thingsboard-ai-solution-controller-api/) — The ai-solution-controller API from ThingsBoard, for ai-solution-controller.
+- [ThingsBoard AI Tool Controller API](https://apis.io/apis/thingsboard/thingsboard-ai-tool-controller-api/) — The ai-tool-controller API from ThingsBoard, for ai-tool-controller.
+- [ThingsBoard Alarm Rule Controller API](https://apis.io/apis/thingsboard/thingsboard-alarm-rule-controller-api/) — The alarm-rule-controller API from ThingsBoard, for alarm-rule-controller.
+- [ThingsBoard Billing Endpoint Controller API](https://apis.io/apis/thingsboard/thingsboard-billing-endpoint-controller-api/) — The billing-endpoint-controller API from ThingsBoard, for billing-endpoint-controller.
+- [ThingsBoard Blob Entity Controller API](https://apis.io/apis/thingsboard/thingsboard-blob-entity-controller-api/) — The blob-entity-controller API from ThingsBoard, for blob-entity-controller.
+- [ThingsBoard Cloud Endpoint Controller API](https://apis.io/apis/thingsboard/thingsboard-cloud-endpoint-controller-api/) — The cloud-endpoint-controller API from ThingsBoard, for cloud-endpoint-controller.
+- [ThingsBoard Converter Controller API](https://apis.io/apis/thingsboard/thingsboard-converter-controller-api/) — The converter-controller API from ThingsBoard, for converter-controller.
+- [ThingsBoard Converter Library Controller API](https://apis.io/apis/thingsboard/thingsboard-converter-library-controller-api/) — The converter-library-controller API from ThingsBoard, for converter-library-controller.
+- [ThingsBoard Custom Menu Controller API](https://apis.io/apis/thingsboard/thingsboard-custom-menu-controller-api/) — The custom-menu-controller API from ThingsBoard, for custom-menu-controller.
+- [ThingsBoard Custom Translation Controller API](https://apis.io/apis/thingsboard/thingsboard-custom-translation-controller-api/) — The custom-translation-controller API from ThingsBoard, for custom-translation-controller.
+- [ThingsBoard Dashboard Report Controller API](https://apis.io/apis/thingsboard/thingsboard-dashboard-report-controller-api/) — The dashboard-report-controller API from ThingsBoard, for dashboard-report-controller.
+- [ThingsBoard Device Group Ota Package Controller API](https://apis.io/apis/thingsboard/thingsboard-device-group-ota-package-controller-api/) — The device-group-ota-package-controller API from ThingsBoard, for device-group-ota-package-controller.
+- [ThingsBoard Entity Group Controller API](https://apis.io/apis/thingsboard/thingsboard-entity-group-controller-api/) — The entity-group-controller API from ThingsBoard, for entity-group-controller.
+- [ThingsBoard Group Permission Controller API](https://apis.io/apis/thingsboard/thingsboard-group-permission-controller-api/) — The group-permission-controller API from ThingsBoard, for group-permission-controller.
+- [ThingsBoard Integration Controller API](https://apis.io/apis/thingsboard/thingsboard-integration-controller-api/) — The integration-controller API from ThingsBoard, for integration-controller.
+- [ThingsBoard Owner Controller API](https://apis.io/apis/thingsboard/thingsboard-owner-controller-api/) — The owner-controller API from ThingsBoard, for owner-controller.
+- [ThingsBoard Report Controller API](https://apis.io/apis/thingsboard/thingsboard-report-controller-api/) — The report-controller API from ThingsBoard, for report-controller.
+- [ThingsBoard Report Template Controller API](https://apis.io/apis/thingsboard/thingsboard-report-template-controller-api/) — The report-template-controller API from ThingsBoard, for report-template-controller.
+- [ThingsBoard Role Controller API](https://apis.io/apis/thingsboard/thingsboard-role-controller-api/) — The role-controller API from ThingsBoard, for role-controller.
+- [ThingsBoard Scheduler Event Controller API](https://apis.io/apis/thingsboard/thingsboard-scheduler-event-controller-api/) — The scheduler-event-controller API from ThingsBoard, for scheduler-event-controller.
+- [ThingsBoard Secret Controller API](https://apis.io/apis/thingsboard/thingsboard-secret-controller-api/) — The secret-controller API from ThingsBoard, for secret-controller.
+- [ThingsBoard Self Registration Controller API](https://apis.io/apis/thingsboard/thingsboard-self-registration-controller-api/) — The self-registration-controller API from ThingsBoard, for self-registration-controller.
+- [ThingsBoard Solution Export Import Controller API](https://apis.io/apis/thingsboard/thingsboard-solution-export-import-controller-api/) — The solution-export-import-controller API from ThingsBoard, for solution-export-import-controller.
+- [ThingsBoard Subscription Controller API](https://apis.io/apis/thingsboard/thingsboard-subscription-controller-api/) — The subscription-controller API from ThingsBoard, for subscription-controller.
+- [ThingsBoard System Info Controller API](https://apis.io/apis/thingsboard/thingsboard-system-info-controller-api/) — The system-info-controller API from ThingsBoard, for system-info-controller.
+- [ThingsBoard Thingsboard Error Response Handler API](https://apis.io/apis/thingsboard/thingsboard-thingsboard-error-response-handler-api/) — The thingsboard-error-response-handler API from ThingsBoard, for thingsboard-error-response-handler.
+- [ThingsBoard Translation Controller API](https://apis.io/apis/thingsboard/thingsboard-translation-controller-api/) — The translation-controller API from ThingsBoard, for translation-controller.
+- [ThingsBoard Trendz API Controller API](https://apis.io/apis/thingsboard/thingsboard-trendz-api-controller-api/) — The trendz-api-controller API from ThingsBoard, for trendz-api-controller.
+- [ThingsBoard Trendz Proxy Controller API](https://apis.io/apis/thingsboard/thingsboard-trendz-proxy-controller-api/) — The trendz-proxy-controller API from ThingsBoard, for trendz-proxy-controller.
+- [ThingsBoard User Permissions Controller API](https://apis.io/apis/thingsboard/thingsboard-user-permissions-controller-api/) — The user-permissions-controller API from ThingsBoard, for user-permissions-controller.
+- [ThingsBoard White Labeling Controller API](https://apis.io/apis/thingsboard/thingsboard-white-labeling-controller-api/) — The white-labeling-controller API from ThingsBoard, for white-labeling-controller.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Thingsboard Webhooks](https://apis.io/asyncapis/thingsboard/thingsboard-webhooks/)
 
 #### Agentic access (1)
 
@@ -209,26 +255,36 @@ Postman and Open Collection request collections.
 - [ThingsBoard Edge API](https://apis.io/collections/thingsboard/open-thingsboard-edge/)
 - …and 106 more published on APIs.io
 
-#### Overlays (16)
+#### Overlays (74)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [ThingsBoard Admin Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-admin-controller-api-certification-overlay/)
+- [ThingsBoard Admin Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-admin-controller-api-phrasing-overlay/)
+- [ThingsBoard Ai Model Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-ai-model-controller-api-phrasing-overlay/)
+- [ThingsBoard Alarm Comment Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-alarm-comment-controller-api-phrasing-overlay/)
+- [ThingsBoard Alarm Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-alarm-controller-api-phrasing-overlay/)
+- [ThingsBoard Api Key Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-api-key-controller-api-phrasing-overlay/)
 - [ThingsBoard Asset Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-asset-controller-api-certification-overlay/)
+- [ThingsBoard Asset Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-asset-controller-api-phrasing-overlay/)
 - [ThingsBoard Asset Profile Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-asset-profile-controller-api-certification-overlay/)
+- [ThingsBoard Asset Profile Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-asset-profile-controller-api-phrasing-overlay/)
+- [ThingsBoard Audit Log Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-audit-log-controller-api-phrasing-overlay/)
 - [ThingsBoard Auth Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-auth-controller-api-certification-overlay/)
+- [ThingsBoard Auth Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-auth-controller-api-phrasing-overlay/)
+- [ThingsBoard Calculated Field Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-calculated-field-controller-api-phrasing-overlay/)
+- [ThingsBoard Component Descriptor Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-component-descriptor-controller-api-phrasing-overlay/)
+- [ThingsBoard Customer Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-customer-controller-api-phrasing-overlay/)
 - [ThingsBoard Dashboard Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-dashboard-controller-api-certification-overlay/)
+- [ThingsBoard Dashboard Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-dashboard-controller-api-phrasing-overlay/)
+- [ThingsBoard Device Connectivity Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-connectivity-controller-api-phrasing-overlay/)
 - [ThingsBoard Device Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-controller-api-certification-overlay/)
+- [ThingsBoard Device Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-controller-api-phrasing-overlay/)
 - [ThingsBoard Device Profile Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-profile-controller-api-certification-overlay/)
+- [ThingsBoard Device Profile Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-device-profile-controller-api-phrasing-overlay/)
+- [ThingsBoard Domain Controller Api Phrasing Overlay](https://apis.io/overlays/thingsboard/thingsboard-domain-controller-api-phrasing-overlay/)
 - [ThingsBoard Edge Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-edge-controller-api-certification-overlay/)
-- [ThingsBoard Entities Version Control Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-entities-version-control-controller-api-certification-overlay/)
-- [ThingsBoard Entity Query Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-entity-query-controller-api-certification-overlay/)
-- [ThingsBoard Entity View Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-entity-view-controller-api-certification-overlay/)
-- [ThingsBoard Mail Config Template Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-mail-config-template-controller-api-certification-overlay/)
-- [ThingsBoard Notification Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-notification-controller-api-certification-overlay/)
-- [ThingsBoard Notification Template Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-notification-template-controller-api-certification-overlay/)
-- [ThingsBoard O Auth 2 Config Template Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-o-auth-2-config-template-controller-api-certification-overlay/)
-- [ThingsBoard O Auth 2 Controller Api Certification Overlay](https://apis.io/overlays/thingsboard/thingsboard-o-auth-2-controller-api-certification-overlay/)
+- …and 49 more published on APIs.io
 
 #### Governance rules (2)
 
